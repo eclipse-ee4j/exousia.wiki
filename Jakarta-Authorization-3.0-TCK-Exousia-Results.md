@@ -10,7 +10,7 @@
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
   [Jakarta Authorization TCK 3.0](https://download.eclipse.org/security/jakartaee11/staged/eftl/jakarta-authorization-tck-3.0.0.zip), SHA-256: 70f2e15334cfc525fa3b2ab575a96bd06cde942302d45d12da040242ff969fe8
 - [x] Public URL of TCK Results Summary:<br/>
- 
+  https://github.com/eclipse-ee4j/exousia/wiki/Jakarta-Authorization-3.0-TCK-Exousia-Results
 - [x] Any Additional Specification Certification Requirements:<br/>
   None
 - [x] Java runtime used to run the implementation:<br/>
