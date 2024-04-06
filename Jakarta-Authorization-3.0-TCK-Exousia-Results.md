@@ -19,3 +19,19 @@
   Debian GNU/Linux 10
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
+
+## Results
+
+```shell
+SHA256_GF=dfd1be1db34c009b1c18525d8c70d70152de4f516f33140f616941b99521c65e
+GF_download=https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/8.0.0-M4/glassfish-8.0.0-M4.zip
+SHA256_EXOUSIA=3b722e8c2b7be639b7d0bdf16f0e11d6c481af289fa6ecc8914d9245d25bbecd
+COORDINATES_EXOUSIA=artifactId=exousia groupId=org.glassfish.exousia version=3.0.0-M3
+SHA256_TCK=70f2e15334cfc525fa3b2ab575a96bd06cde942302d45d12da040242ff969fe8
+********************************************************************************
+Completed running 53 tests.
+Number of Tests Failed      = 
+Number of Tests with Errors = 
+********************************************************************************
+JDK_VERSION=openjdk version "21.0.2" 2024-01-16 OpenJDK Runtime Environment (build 21.0.2+13-58) OpenJDK 64-Bit Server VM (build 21.0.2+13-58, mixed mode, sharing)
+```
