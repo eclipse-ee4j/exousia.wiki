@@ -1,4 +1,4 @@
-# Jakarta Authorization 3.0 TCK (Java SE 17)
+# Jakarta Authorization 3.0 TCK (Java SE 21)
 
 - [x] Organization Name ("Organization") and, if applicable, URL:<br/>
   Eclipse Foundation
