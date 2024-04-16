@@ -6,7 +6,7 @@
   [Exousia 3.0.0-M3](https://github.com/eclipse-ee4j/exousia/releases/tag/3.0.0-M3-RELEASE)
 [Eclipse Glassfish 8.0.0-M4](https://github.com/eclipse-ee4j/glassfish/releases/download/8.0.0-M4/glassfish-8.0.0-M4.zip)
 - [x] Specification Name, Version and download URL:<br/>
-  [Jakarta Authorization, 2.1](https://jakarta.ee/specifications/authorization/3.0/)
+  [Jakarta Authorization, 3.0](https://jakarta.ee/specifications/authorization/3.0/)
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
   [Jakarta Authorization TCK 3.0](https://download.eclipse.org/security/jakartaee11/staged/eftl/jakarta-authorization-tck-3.0.0.zip), SHA-256: 70f2e15334cfc525fa3b2ab575a96bd06cde942302d45d12da040242ff969fe8
 - [x] Public URL of TCK Results Summary:<br/>
