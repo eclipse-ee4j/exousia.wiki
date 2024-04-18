@@ -3,9 +3,9 @@
 - [x] Organization Name ("Organization") and, if applicable, URL:<br/>
   Eclipse Foundation
 - [x] Product Name, Version and download URL (if applicable):<br/>
-  [Exousia 3.0.0-M3](https://github.com/eclipse-ee4j/exousia/releases/tag/3.0.0-M3-RELEASE)
-[Eclipse Glassfish 8.0.0-M5](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-M5/glassfish-8.0.0-M5.zip)
-[Eclipse Glassfish 8.0.0-JDK17-M5](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-JDK17-M5/)
+  * [Exousia 3.0.0-M3](https://github.com/eclipse-ee4j/exousia/releases/tag/3.0.0-M3-RELEASE)
+  * [Eclipse Glassfish 8.0.0-M5](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-M5/glassfish-8.0.0-M5.zip) (JDK 21)
+  * [Eclipse Glassfish 8.0.0-JDK17-M5](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-JDK17-M5/glassfish-8.0.0-JDK17-M5.zip) (JDK 17)
 - [x] Specification Name, Version and download URL:<br/>
   [Jakarta Authorization, 3.0](https://jakarta.ee/specifications/authorization/3.0/)
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
@@ -15,8 +15,8 @@
 - [x] Any Additional Specification Certification Requirements:<br/>
   None
 - [x] Java runtime used to run the implementation:<br/>
- openjdk version "21.0.2" 2024-01-16 OpenJDK Runtime Environment (build 21.0.2+13-58) OpenJDK 64-Bit Server VM (build 21.0.2+13-58, mixed mode, sharing)
- openjdk version "17.0.2" 2022-01-18 OpenJDK Runtime Environment (build 17.0.2+8-86) OpenJDK 64-Bit Server VM (build 17.0.2+8-86, mixed mode, sharing)
+  * openjdk version "21.0.2" 2024-01-16 OpenJDK Runtime Environment (build 21.0.2+13-58) OpenJDK 64-Bit Server VM (build 21.0.2+13-58, mixed mode, sharing)
+  * openjdk version "17.0.2" 2022-01-18 OpenJDK Runtime Environment (build 17.0.2+8-86) OpenJDK 64-Bit Server VM (build 17.0.2+8-86, mixed mode, sharing)
 - [x] Summary of the information for the certification environment, operating system, cloud, ...:<br/>
   Debian GNU/Linux 10 (buster)
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
